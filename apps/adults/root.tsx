@@ -28,6 +28,7 @@ export const Layout = ({ children }: { children: React.ReactNode }) => (
 			<meta name="viewport" content="width=device-width, initial-scale=1.0" />
 			<title>CodiGO!</title>
 			<link rel="icon" href="/favicon.svg" />
+			<script src="https://vlibras.gov.br/app/vlibras-plugin.js"></script>
 			<ColorSchemeScript defaultColorScheme="auto" />
 			<Meta />
 			<Links />
