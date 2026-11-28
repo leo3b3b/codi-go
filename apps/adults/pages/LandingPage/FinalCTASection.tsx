@@ -54,6 +54,8 @@ export const FinalCTASection = () => (
 					<UI.Group mt="sm" gap="sm" wrap="wrap">
 						<UI.Button
 							component="a"
+							target="_blank"
+							rel="noopener noreferrer"
 							href={`mailto:${SUPPORT_EMAIL}`}
 							size="lg"
 							variant="white"
